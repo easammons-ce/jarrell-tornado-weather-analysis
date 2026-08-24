@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jarrell-tornado-weather-analysis"
+version = "0.1.0"
+description = "Exploratory visualization of NOAA surface observations around the 1997 Jarrell tornado"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Emily Sammons" }
+]
+dependencies = [
+  "matplotlib>=3.7,<4",
+  "pandas>=2.0,<3",
+]
+
+[project.urls]
+Repository = "https://github.com/easammons-ce/jarrell-tornado-weather-analysis"
+Data = "https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database"
+
+[tool.setuptools]
+py-modules = ["jarrell_analysis"]
+package-dir = { "" = "src" }
